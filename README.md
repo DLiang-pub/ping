@@ -1,12 +1,14 @@
 # Meet Ping, a small language model from 1999
 
-**[Try the demo](https://www.ping1999.com) · [Weights on Hugging Face](https://huggingface.co/onlatentstates/ping) · [Model card](docs/model-card.md)**
+**[Try the demo](https://www.ping1999.com) (open until 31 December 2026) · [Read the story](https://onlatentstates.substack.com/p/i-built-a-168b-parameter-language) · [Weights on Hugging Face](https://huggingface.co/onlatentstates/ping) · [Model card](docs/model-card.md)**
 
 The year 2000 is still in the future. The Internet is something to be optimistic about. Kofi Annan is Secretary-General of the UN. Y2K is a few hours away.
 
 That is where Ping lives: the last evening of 31 December 1999. Inspired by Andrej Karpathy’s [nanochat](https://github.com/karpathy/nanochat), I wanted to see whether I could build a small language model that felt like a conversation with that moment—its interests, its blind spots and its misplaced confidence.
 
 Ping’s base model was trained from scratch using nanochat, with its own weights and tokenizer. It has **1.68 billion parameters** (2.82 billion counting its embedding lookup tables) and was trained on **20.1 billion tokens** of text published by the end of 1999.
+
+This page is the technical record: what Ping read, how it was trained and how it measures up. The story of building it, including the experiments that made Ping worse and what it all cost, is in [I Built a 1.68B-Parameter Language Model That Thinks It’s 1999. Here’s What Went Wrong.](https://onlatentstates.substack.com/p/i-built-a-168b-parameter-language)
 
 Three things to know before you start.
 
@@ -176,6 +178,8 @@ uv run python "$NANOCHAT_BASE_DIR/ping_chat.py"
 Keep the snapshot’s folders as they are; the script expects `chatsft_checkpoints/ping/` and `tokenizer/`. The wrapper adds Ping’s date/persona line and sampling settings. It does **not** add the demo’s calculator, spelling hint, moderation or guard. The [model card](docs/model-card.md) has the exact layout, hashes and limitations.
 
 **Memory.** The verified route is a CUDA GPU with at least 24 GB free: the load peaked at 21 to 22 GiB, because nanochat’s loader briefly holds the model twice. It has also run on a 16 GB Apple Silicon Mac mini, more slowly; that route and smaller graphics cards were not part of the release check.
+
+**Formats.** Ping runs on nanochat’s own code. There is no GGUF, Ollama or llama.cpp build.
 
 ## Acknowledgements
 
