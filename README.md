@@ -8,7 +8,7 @@ That is where Ping lives: the last evening of 31 December 1999. Inspired by Andr
 
 Ping’s base model was trained from scratch using nanochat, with its own weights and tokenizer. It has **1.68 billion parameters** (2.82 billion counting its embedding lookup tables) and was trained on **20.1 billion tokens** of text published by the end of 1999.
 
-This page is the technical record: what Ping read, how it was trained and how it measures up. The story of building it, including the experiments that made Ping worse and what it all cost, is in [I Built a 1.68B-Parameter Language Model That Thinks It’s 1999. Here’s What Went Wrong.](https://onlatentstates.substack.com/p/i-built-a-168b-parameter-language)
+This page is the technical record: what Ping read, how it was trained and how it measures up. The story of building it, including the experiments that made Ping worse and what it all cost, is in [I Built a Language Model That Thinks It’s 1999. Here’s What It Taught Me.](https://onlatentstates.substack.com/p/i-built-a-168b-parameter-language)
 
 Three things to know before you start.
 
