@@ -17,7 +17,7 @@ Ping reflects the culture and values of the texts it was trained on, not the vie
 
 **Release:** the frozen Ping checkpoint, its tokenizer and a chat script are in the [Hugging Face repository](https://huggingface.co/onlatentstates/ping). The demo is at [ping1999.com](https://www.ping1999.com) until the end of 31 December 2026, Singapore time.
 
-Write-up and charts: [DLiang-pub/ping](https://github.com/DLiang-pub/ping) · Demo: [ping1999.com](https://www.ping1999.com)
+Write-up and charts: [DLiang-pub/ping](https://github.com/DLiang-pub/ping) · Demo: [ping1999.com](https://www.ping1999.com) · The story: [I Built a Language Model That Thinks It’s 1999. Here’s What It Taught Me.](https://onlatentstates.substack.com/p/i-built-a-168b-parameter-language)
 
 ## Model details
 
